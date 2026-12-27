@@ -1,0 +1,185 @@
+test_cap_redesign_both_gains (selftest_v19.V19.test_cap_redesign_both_gains) ... ok
+test_controller_rejects_wrong_design (selftest_v19.V19.test_controller_rejects_wrong_design) ... ok
+test_estimator_unchanged (selftest_v19.V19.test_estimator_unchanged) ... ok
+test_exact_poles_unconstrained (selftest_v19.V19.test_exact_poles_unconstrained) ... ok
+test_fixed_unchanged (selftest_v19.V19.test_fixed_unchanged) ... ok
+test_invalid_inputs (selftest_v19.V19.test_invalid_inputs) ... ok
+test_linear_grid_examples (selftest_v19.V19.test_linear_grid_examples) ... ok
+test_real_backend_profile_consistent (selftest_v19.V19.test_real_backend_profile_consistent) ... ok
+test_virtual_full_loop (selftest_v19.V19.test_virtual_full_loop) ... ok
+test_fault_never_restarts (selftest_v18.Automated.test_fault_never_restarts) ... Fixed: session 11203, 0.000 s -> 2000 RPM
+ok
+test_headless_backend_preserves_pending_interlock (selftest_v18.Automated.test_headless_backend_preserves_pending_interlock) ... ok
+test_invalid_profiles (selftest_v18.Automated.test_invalid_profiles) ... ok
+test_missed_deadline (selftest_v18.Automated.test_missed_deadline) ... ok
+test_preflight_requires_real_sensors_and_baseline (selftest_v18.Automated.test_preflight_requires_real_sensors_and_baseline) ... ok
+test_profile (selftest_v18.Automated.test_profile) ... ok
+test_real_state_machine_two_trials (selftest_v18.Automated.test_real_state_machine_two_trials) ... Fixed: session 26481, 0.000 s -> 2000 RPM
+Fixed: 3 s -> 2500 RPM (confirmed)
+Fixed: 6 s -> 1500 RPM (confirmed)
+Fixed: STOP confirmed
+Cooling down: 30 s continuously stationary with baseline gains
+Adaptive: session 26384, 0.000 s -> 2000 RPM
+Adaptive: 3 s -> 2500 RPM (confirmed)
+Adaptive: 6 s -> 1500 RPM (confirmed)
+Adaptive: STOP confirmed
+ok
+test_refused_transition_aborts (selftest_v18.Automated.test_refused_transition_aborts) ... Fixed: session 24056, 0.000 s -> 2000 RPM
+ok
+test_reverse_order (selftest_v18.Automated.test_reverse_order) ... Adaptive: session 61812, 0.000 s -> 2000 RPM
+Adaptive: 3 s -> 2500 RPM (confirmed)
+Adaptive: 6 s -> 1500 RPM (confirmed)
+Adaptive: STOP confirmed
+Cooling down: 30 s continuously stationary with baseline gains
+Fixed: session 48584, 0.000 s -> 2000 RPM
+Fixed: 3 s -> 2500 RPM (confirmed)
+Fixed: 6 s -> 1500 RPM (confirmed)
+Fixed: STOP confirmed
+ok
+test_unexpected_stop_never_restarts (selftest_v18.Automated.test_unexpected_stop_never_restarts) ... Fixed: session 25477, 0.000 s -> 2000 RPM
+ok
+test_bad_plant (selftest_v17.Optimization.test_bad_plant) ... ok
+test_collinear_still_blocked (selftest_v17.Optimization.test_collinear_still_blocked) ... ok
+test_commissioning_virtual (selftest_v17.Optimization.test_commissioning_virtual) ... ok
+test_exact_poles_and_wire (selftest_v17.Optimization.test_exact_poles_and_wire) ... ok
+test_illustrative_uncertainty (selftest_v17.Optimization.test_illustrative_uncertainty) ... ok
+test_new_method_required (selftest_v17.Optimization.test_new_method_required) ... ok
+test_proportional_gain_varies (selftest_v17.Optimization.test_proportional_gain_varies) ... ok
+test_rolling_history_and_reset (selftest_v17.Optimization.test_rolling_history_and_reset) ... ok
+test_automatic_only (selftest_v16.Commissioning.test_automatic_only) ... ok
+test_explicit_start_and_peer (selftest_v16.Commissioning.test_explicit_start_and_peer) ... ok
+test_fixed_mode_locked (selftest_v16.Commissioning.test_fixed_mode_locked) ... ok
+test_full_handoff (selftest_v16.Commissioning.test_full_handoff) ... ok
+test_invalid_supply (selftest_v16.Commissioning.test_invalid_supply) ... ok
+test_missing_live_sensor (selftest_v16.Commissioning.test_missing_live_sensor) ... ok
+test_node2_invalid_sensor (selftest_v16.Commissioning.test_node2_invalid_sensor) ... ok
+test_node2_rechecks_sensor (selftest_v16.Commissioning.test_node2_rechecks_sensor) ... ok
+test_node2_step_envelope (selftest_v16.Commissioning.test_node2_step_envelope) ... ok
+test_out_of_range (selftest_v16.Commissioning.test_out_of_range) ... ok
+test_sample_changes_before_transmit (selftest_v16.Commissioning.test_sample_changes_before_transmit) ... ok
+test_stage_rounding (selftest_v16.Commissioning.test_stage_rounding) ... ok
+test_stale (selftest_v16.Commissioning.test_stale) ... ok
+test_start_requires_live_ads (selftest_v16.Commissioning.test_start_requires_live_ads) ... ok
+test_stop_cancels (selftest_v16.Commissioning.test_stop_cancels) ... ok
+test_ui_lock_manual_edit (selftest_v16.Commissioning.test_ui_lock_manual_edit) ... ok
+test_worker_generation (selftest_v16.Commissioning.test_worker_generation) ... ok
+test_wrong_epoch (selftest_v16.Commissioning.test_wrong_epoch) ... ok
+test_wrong_sample (selftest_v16.Commissioning.test_wrong_sample) ... ok
+test_bad_plant (selftest_v15.DesignChecks.test_bad_plant) ... ok
+test_exact_poles (selftest_v15.DesignChecks.test_exact_poles) ... ok
+test_live_experimental_output (selftest_v15.DesignChecks.test_live_experimental_output) ... ok
+test_negative_legacy_case (selftest_v15.DesignChecks.test_negative_legacy_case) ... ok
+test_physical_lock (selftest_v15.DesignChecks.test_physical_lock) ... ok
+test_pi_integrates_before_output (selftest_v15.DesignChecks.test_pi_integrates_before_output) ... ok
+test_recorded_candidate_results (selftest_v15.DesignChecks.test_recorded_candidate_results) ... ok
+test_virtual_scheduled_handoff (selftest_v15.DesignChecks.test_virtual_scheduled_handoff) ... ok
+test_grounded (selftest_live_ads.Tests.test_grounded) ... ok
+test_live (selftest_live_ads.Tests.test_live) ... ok
+test_missing_current (selftest_live_ads.Tests.test_missing_current) ... ok
+test_wire_proxy (selftest_live_ads.Tests.test_wire_proxy) ... ok
+test_above_old_range (selftest_v13.Handoff.test_above_old_range) ... ok
+test_complete_handoff (selftest_v13.Handoff.test_complete_handoff) ... ok
+test_fixed_unchanged (selftest_v13.Handoff.test_fixed_unchanged) ... ok
+test_invalid (selftest_v13.Handoff.test_invalid) ... ok
+test_invalid_hold (selftest_v13.Handoff.test_invalid_hold) ... ok
+test_live_locked (selftest_v13.Handoff.test_live_locked) ... ok
+test_manual_not_adaptive (selftest_v13.Handoff.test_manual_not_adaptive) ... ok
+test_min_interval (selftest_v13.Handoff.test_min_interval) ... ok
+test_stale (selftest_v13.Handoff.test_stale) ... ok
+test_stop_cancels (selftest_v13.Handoff.test_stop_cancels) ... ok
+test_unstable_target (selftest_v13.Handoff.test_unstable_target) ... ok
+test_wire_overflow (selftest_v13.Handoff.test_wire_overflow) ... ok
+test_wrong_epoch (selftest_v13.Handoff.test_wrong_epoch) ... ok
+test_wrong_sample (selftest_v13.Handoff.test_wrong_sample) ... ok
+test_log_error_visible (selftest_v12.Checks.test_log_error_visible) ... ok
+test_overflow_resets_epoch (selftest_v12.Checks.test_overflow_resets_epoch) ... ok
+test_page_no_gain_edit_or_apply (selftest_v12.Checks.test_page_no_gain_edit_or_apply) ... ok
+test_physical_adaptive_still_locked (selftest_v12.Checks.test_physical_adaptive_still_locked) ... ok
+test_stale (selftest_v12.Checks.test_stale) ... ok
+test_stop_clears (selftest_v12.Checks.test_stop_clears) ... ok
+test_wire_replay (selftest_v12.Checks.test_wire_replay) ... ok
+test_worker_missing (selftest_v12.Checks.test_worker_missing) ... ok
+test_adaptive_reserved (selftest_v09.Modes.test_adaptive_reserved) ... ok
+test_bad_pair (selftest_v09.Modes.test_bad_pair) ... ok
+test_fault_reset_requires_safe_and_no_restart (selftest_v09.Modes.test_fault_reset_requires_safe_and_no_restart) ... ok
+test_hard_fault_not_reset (selftest_v09.Modes.test_hard_fault_not_reset) ... ok
+test_manual_wider_gain (selftest_v09.Modes.test_manual_wider_gain) ... ok
+test_master_adaptive_start_blocked (selftest_v09.Modes.test_master_adaptive_start_blocked) ... ok
+test_master_reset_confirm (selftest_v09.Modes.test_master_reset_confirm) ... ok
+test_max_relative_step (selftest_v09.Modes.test_max_relative_step) ... ok
+test_ranges (selftest_v09.Modes.test_ranges) ... ok
+test_ui_modes (selftest_v09.Modes.test_ui_modes) ... ok
+test_gain_application_and_bumpless (selftest_v08b.GainTests.test_gain_application_and_bumpless) ... ok
+test_invalid_feedback_rejects (selftest_v08b.GainTests.test_invalid_feedback_rejects) ... ok
+test_mode_locked_running (selftest_v08b.GainTests.test_mode_locked_running) ... ok
+test_stop_cancels_pending_and_retires_mode (selftest_v08b.GainTests.test_stop_cancels_pending_and_retires_mode) ... ok
+test_gain_page_stop_and_presets (selftest_v08b.GraphTests.test_gain_page_stop_and_presets) ... ok
+test_running_loss_not_zero (selftest_v08b.GraphTests.test_running_loss_not_zero) ... ok
+test_sequence_gap_breaks_line (selftest_v08b.GraphTests.test_sequence_gap_breaks_line) ... ok
+test_start_stop_no_edge_graph_and_validity (selftest_v08b.GraphTests.test_start_stop_no_edge_graph_and_validity) ... ok
+test_ack_and_report_both_required (selftest_v08b.MasterTests.test_ack_and_report_both_required) ... ok
+test_reject_retains_run (selftest_v08b.MasterTests.test_reject_retains_run) ... ok
+test_timeout_disables (selftest_v08b.MasterTests.test_timeout_disables) ... ok
+test_backlog_rejected (selftest_v08b.WorkerTests.test_backlog_rejected) ... ok
+test_expired_batch_fault (selftest_v08b.WorkerTests.test_expired_batch_fault) ... ok
+test_paced_batch (selftest_v08b.WorkerTests.test_paced_batch) ... ok
+test_counter_unknown_or_reset (selftest_pacing.Tests.test_counter_unknown_or_reset) ... ok
+test_deadline (selftest_pacing.Tests.test_deadline) ... ok
+test_no_pacing (selftest_pacing.Tests.test_no_pacing) ... ok
+test_oversleep (selftest_pacing.Tests.test_oversleep) ... ok
+test_spacing (selftest_pacing.Tests.test_spacing) ... ok
+test_trim_only_on_first_valid_feedback_at_1000 (selftest_pacing.Tests.test_trim_only_on_first_valid_feedback_at_1000) ... ok
+test_ui_label (selftest_pacing.Tests.test_ui_label) ... ok
+test_invalid_start (selftest_interactive.ControllerTests.test_invalid_start) ... ok
+test_peer_reboot_stops (selftest_interactive.ControllerTests.test_peer_reboot_stops) ... ok
+test_stale_data_stops (selftest_interactive.ControllerTests.test_stale_data_stops) ... ok
+test_start_change_stop (selftest_interactive.ControllerTests.test_start_change_stop) ... ok
+test_stop_requires_ack_and_fresh_state (selftest_interactive.ControllerTests.test_stop_requires_ack_and_fresh_state) ... ok
+test_ui_lease_stops (selftest_interactive.ControllerTests.test_ui_lease_stops) ... ok
+test_wrong_ack (selftest_interactive.ControllerTests.test_wrong_ack) ... ok
+test_fault_latched (selftest_interactive.RemoteTests.test_fault_latched) ... ok
+test_limit (selftest_interactive.RemoteTests.test_limit) ... ok
+test_reject_gain (selftest_interactive.RemoteTests.test_reject_gain) ... ok
+test_stop_preempts_queued_commands (selftest_interactive.RemoteTests.test_stop_preempts_queued_commands) ... ok
+test_stop_restart_new_session (selftest_interactive.RemoteTests.test_stop_restart_new_session) ... ok
+test_zero_before_run_and_fresh_sequence (selftest_interactive.RemoteTests.test_zero_before_run_and_fresh_sequence) ... ok
+test_limits_and_stop_on_all_pages (selftest_interactive.UITests.test_limits_and_stop_on_all_pages) ... ok
+test_groups_and_restart (selftest_monitor.Tests.test_groups_and_restart) ... ok
+test_invalid_and_master_frames (selftest_monitor.Tests.test_invalid_and_master_frames) ... ok
+test_no_commands (selftest_monitor.Tests.test_no_commands) ... ok
+test_sequence_wrap (selftest_monitor.Tests.test_sequence_wrap) ... ok
+test_stale (selftest_monitor.Tests.test_stale) ... ok
+test_validity (selftest_monitor.Tests.test_validity) ... ok
+test_groups (selftest_integration.Tests.test_groups) ... ok
+test_pi (selftest_integration.Tests.test_pi) ... ok
+test_remote (selftest_integration.Tests.test_remote) ... ok
+test_stop (selftest_integration.Tests.test_stop) ... ok
+test_full_gain_schedule (selftest_gain.GainTests.test_full_gain_schedule) ... ok
+test_gain_test_speed_cap (selftest_gain.GainTests.test_gain_test_speed_cap) ... ok
+test_integral_infeasible_rejected (selftest_gain.GainTests.test_integral_infeasible_rejected) ... ok
+test_invalid_session (selftest_gain.GainTests.test_invalid_session) ... ok
+test_mode_requires_opt_in (selftest_gain.GainTests.test_mode_requires_opt_in) ... ok
+test_stop_cancels_pending_application (selftest_gain.GainTests.test_stop_cancels_pending_application) ... ok
+test_unsafe_speed_or_feedback (selftest_gain.GainTests.test_unsafe_speed_or_feedback) ... ok
+test_watchdog_cancels_pending (selftest_gain.GainTests.test_watchdog_cancels_pending) ... ok
+test_already_configured (selftest_gain.InitTests.test_already_configured) ... can0 ready: 500000 bit/s, ERROR-ACTIVE, restart-ms 100
+ok
+test_configure_and_verify (selftest_gain.InitTests.test_configure_and_verify) ... Configuring can0: 500 kbit/s (sudo may request password)
+can0 ready: 500000 bit/s, ERROR-ACTIVE, restart-ms 100
+ok
+test_failed_verification (selftest_gain.InitTests.test_failed_verification) ... Configuring can0: 500 kbit/s (sudo may request password)
+ok
+test_collinear (test_shadow.Checks.test_collinear) ... ok
+test_demo_candidates_and_dropout (test_shadow.Checks.test_demo_candidates_and_dropout) ... ok
+test_gap (test_shadow.Checks.test_gap) ... ok
+test_invalid_numeric (test_shadow.Checks.test_invalid_numeric) ... ok
+test_missing_electrical (test_shadow.Checks.test_missing_electrical) ... ok
+test_proxy_not_accepted (test_shadow.Checks.test_proxy_not_accepted) ... ok
+test_reboot_resets_estimate (test_shadow.Checks.test_reboot_resets_estimate) ... ok
+test_stale (test_shadow.Checks.test_stale) ... ok
+test_wrap (test_shadow.Checks.test_wrap) ... ok
+
+----------------------------------------------------------------------
+Ran 155 tests in 6.149s
+
+OK

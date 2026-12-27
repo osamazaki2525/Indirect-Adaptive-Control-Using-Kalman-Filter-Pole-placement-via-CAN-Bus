@@ -1,0 +1,36 @@
+[
+  {
+    "mode": 0,
+    "samples": 3550,
+    "proposals": 0,
+    "accepted": 0,
+    "rejected": 0,
+    "confirmed": 0,
+    "invalid_updates": 0,
+    "max_kp": 3e-05,
+    "max_ki": 0.00017,
+    "rmse_rpm_5_to_70": 136.6021510591527,
+    "fault_samples": 0,
+    "stop_confirmed": true,
+    "final_duty": 0.0,
+    "complete_groups": 3550,
+    "malformed": 0
+  },
+  {
+    "mode": 1,
+    "samples": 3550,
+    "proposals": 43,
+    "accepted": 43,
+    "rejected": 0,
+    "confirmed": 43,
+    "invalid_updates": 0,
+    "max_kp": 5.5e-05,
+    "max_ki": 0.00024371,
+    "rmse_rpm_5_to_70": 116.0080106025469,
+    "fault_samples": 0,
+    "stop_confirmed": true,
+    "final_duty": 0.0,
+    "complete_groups": 3550,
+    "malformed": 0
+  }
+]

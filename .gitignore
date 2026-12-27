@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+logs/
+run_*/
+*.log
+node2_interactive_*.csv
+ui_session_*.csv
+can_samples_*.csv
+can_frames_*.csv
+estimator_*.csv
+adaptive_handoff_*.csv
+*_timing_fault.json
+!data/evidence/**/*.csv

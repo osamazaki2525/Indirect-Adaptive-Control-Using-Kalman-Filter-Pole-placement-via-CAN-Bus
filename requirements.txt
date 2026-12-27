@@ -1,0 +1,4 @@
+# Python dependencies for the master/estimator. Prefer Raspberry Pi OS apt packages.
+numpy>=1.21
+# Tkinter, lgpio, gpiozero, smbus and SocketCAN tooling are OS-specific.
+# Use scripts/install.sh node1|node2; no pip install of GPIO libraries required.

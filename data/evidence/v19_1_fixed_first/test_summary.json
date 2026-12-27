@@ -1,0 +1,92 @@
+{
+  "design_profile": "v19",
+  "outcome": "COMPLETED",
+  "reason": "",
+  "final_phase": "STOPPED",
+  "order": [
+    "Fixed",
+    "Adaptive"
+  ],
+  "profile": [
+    {
+      "start_s": 0.0,
+      "rpm": 2000,
+      "duration_s": 10
+    },
+    {
+      "start_s": 10.0,
+      "rpm": 2500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 20.0,
+      "rpm": 1500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 30.0,
+      "rpm": 2500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 40.0,
+      "rpm": 1500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 50.0,
+      "rpm": 3000,
+      "duration_s": 10
+    },
+    {
+      "start_s": 60.0,
+      "rpm": 2000,
+      "duration_s": 15
+    },
+    {
+      "start_s": 75.0,
+      "rpm": 2500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 85.0,
+      "rpm": 1500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 95.0,
+      "rpm": 2500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 105.0,
+      "rpm": 1500,
+      "duration_s": 10
+    },
+    {
+      "start_s": 115.0,
+      "rpm": 3000,
+      "duration_s": 10
+    },
+    {
+      "start_s": 125.0,
+      "rpm": 2000,
+      "duration_s": 15
+    }
+  ],
+  "cooldown_s": 30.0,
+  "trials": [
+    {
+      "mode": "Fixed",
+      "session": 11868,
+      "planned_duration_s": 140.0,
+      "observed_duration_s": 140.02267398299955
+    },
+    {
+      "mode": "Adaptive",
+      "session": 59806,
+      "planned_duration_s": 140.0,
+      "observed_duration_s": 140.02254089100006
+    }
+  ]
+}

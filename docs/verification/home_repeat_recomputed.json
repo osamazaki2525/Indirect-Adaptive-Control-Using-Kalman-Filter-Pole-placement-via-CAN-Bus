@@ -1,0 +1,45 @@
+{
+  "source": "v19_1_fixed_first",
+  "outcome": "COMPLETED",
+  "order": [
+    "Fixed",
+    "Adaptive"
+  ],
+  "motor_samples": 17498,
+  "can_frames": 72815,
+  "received_groups": 16112,
+  "missed_slots": 0,
+  "fault_samples": 0,
+  "max_report_late_ms": 22.67398299954948,
+  "max_request_late_ms": 0.7391339995592716,
+  "max_work_before_log_ms": 4.389480000099866,
+  "max_tx_batch_ms": 11.96219100165763,
+  "estimator_queue_drops": 0,
+  "proposals": 80,
+  "trials": {
+    "Fixed": {
+      "running_samples": 7001,
+      "rmse_rpm": 198.8829554133649,
+      "rmse_after_30s_rpm": 149.95104323729612,
+      "mae_rpm": 47.20226615223718,
+      "applied_updates": 0,
+      "first_update_s": null,
+      "max_bumpless_pwm_difference_percent": 0,
+      "final_kp": 3e-05,
+      "final_ki": 0.00017,
+      "confirmed_gain_pairs": 0
+    },
+    "Adaptive": {
+      "running_samples": 7001,
+      "rmse_rpm": 180.06297686724469,
+      "rmse_after_30s_rpm": 120.11252098256746,
+      "mae_rpm": 37.9696838201903,
+      "applied_updates": 80,
+      "first_update_s": 21.42,
+      "max_bumpless_pwm_difference_percent": 0.0,
+      "final_kp": 5.435e-05,
+      "final_ki": 0.00023677,
+      "confirmed_gain_pairs": 80
+    }
+  }
+}

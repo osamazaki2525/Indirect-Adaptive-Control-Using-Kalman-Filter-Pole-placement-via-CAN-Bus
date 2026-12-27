@@ -1,0 +1,17 @@
+Adaptive design: v19
+Adaptive -> Fixed | 140 s per mode | 30 s stationary between trials
+   0.0 s: 2000 RPM for 10 s
+  10.0 s: 2500 RPM for 10 s
+  20.0 s: 1500 RPM for 10 s
+  30.0 s: 2500 RPM for 10 s
+  40.0 s: 1500 RPM for 10 s
+  50.0 s: 3000 RPM for 10 s
+  60.0 s: 2000 RPM for 15 s
+  75.0 s: 2500 RPM for 10 s
+  85.0 s: 1500 RPM for 10 s
+  95.0 s: 2500 RPM for 10 s
+ 105.0 s: 1500 RPM for 10 s
+ 115.0 s: 3000 RPM for 10 s
+ 125.0 s: 2000 RPM for 15 s
+ 140.0 s: STOP
+Plan only: no CAN or motor access. Add --execute to run.

@@ -1,0 +1,22 @@
+{
+  "profile": "university",
+  "deployable": false,
+  "node1": "Raspberry Pi 1B+",
+  "node2": "Raspberry Pi 1B+",
+  "motor": "Mabuchi WRS-365SH",
+  "encoder": "LM393 optical, 20 pulses/rev (verify wheel and edges)",
+  "can_module": "Joy-it SBC-CAN01",
+  "can_bitrate": 500000,
+  "desired_max_rpm": 4500,
+  "qualified_target_rpm": null,
+  "ra_ohm_bench_provisional": 15,
+  "la_h_bench_provisional": 0.0065,
+  "ke_vs_rad": null,
+  "j_kg_m2": null,
+  "b_nm_s_rad": null,
+  "pwm_voltage_model": null,
+  "pi_gains": null,
+  "gpio_map": null,
+  "sensor_calibration": null,
+  "reason": "Different motor, encoder, CAN board and Pi architecture. No home parameters may be silently substituted. Commissioning and verification required."
+}
