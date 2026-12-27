@@ -4,7 +4,6 @@
 
 Two Raspberry Pis implement indirect adaptive speed control of a DC motor. Node 2 acquires live INA219 supply voltage/current, ADS1115 motor terminal voltage and encoder speed, runs a 50 Hz PI controller, and reports measurements over Classical CAN. Node 1 estimates effective electrical parameters, updates the local motor model, calculates PI gains with discrete pole placement and confirms automatic gain application.
 
-This repository is reorganized from the physical v1.9.1 baseline. The controller design, estimator tuning, protocol, hardware limits and timing patch are retained. The final package itself has been regression-tested offline, not yet deployed to the Pis. The separate university profile is deliberately non-deployable pending commissioning. This is not a calibrated or safety-certified motor controller.
 
 ## Quick start (home hardware only)
 
