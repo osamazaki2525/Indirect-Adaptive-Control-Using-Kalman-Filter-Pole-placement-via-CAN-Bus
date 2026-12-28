@@ -1,6 +1,6 @@
 # B06 — Indirect Adaptive Control Using Kalman Filter, Pole placement via CAN Bus
 
-**Version 2.0.0 | final  software release candidate **
+**Version 2.0.0 | final  software release candidate**
 
 Two Raspberry Pis implement indirect adaptive speed control of a DC motor. Node 2 acquires live INA219 supply voltage/current, ADS1115 motor terminal voltage and encoder speed, runs a 50 Hz PI controller, and reports measurements over Classical CAN. Node 1 estimates effective electrical parameters, updates the local motor model, calculates PI gains with discrete pole placement and confirms automatic gain application.
 
