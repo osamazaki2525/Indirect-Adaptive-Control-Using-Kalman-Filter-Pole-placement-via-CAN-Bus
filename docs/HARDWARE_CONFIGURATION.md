@@ -2,19 +2,18 @@
 
 The two hardware profiles are not interchangeable. `config/home.py` contains frozen home commissioning settings actually used by the runtime. `config/university.json` is a separate, incomplete commissioning record, not a runnable profile. Public launchers reject `--hardware-profile university` before any CAN or GPIO access. Do not work around the gate by using the home profile on university equipment.
 
-| Parameter | Home (tested baseline) | University (pending) |
+| Parameter |  University (pending) |
 |---|---|---|
-| Node 1 | Pi 4, virtual 480×320 display | Pi 1B+, 3.5-inch resistive touchscreen |
-| Node 2 | Pi 3 B+, GA25-371 geared motor | Pi 1B+, Mabuchi WRS-365SH |
-| Encoder | single channel, 11 edges/internal revolution | LM393 optical, 20 pulses/rev provisional |
-| CAN | existing MCP2515, SPI1, 500 kbit/s | Joy-it SBC-CAN01, verify SPI/IRQ and oscillator |
-| Motor driver | L298N | L298N, verify wiring and supply |
-| Target RPM | 1–3000; STOP is zero | desired max 4500, not qualified |
-| Overspeed | 4000 RPM home limit | TBD after commissioning |
-| PWM | 1 kHz, max 65% | TBD after commissioning |
-| Supply | nominal 12 V; software range 6–13 V | verify |
-| Electrical model | effective Ra 3.337619 Ω, Ke 0.013674 V·s/rad | prior bench Ra 15 Ω and La 6.5 mH provisional; other constants not identified |
-| Baseline PI | Kp 3e-5, Ki 1.7e-4 | TBD; do not copy home gains |
+| Node 1 | Pi 1B+, 3.5-inch resistive touchscreen |
+| Node 2 | Pi 1B+, Mabuchi WRS-365SH |
+| Encoder| LM393 optical, 20 pulses/rev provisional |
+| CAN | Joy-it SBC-CAN01, verify SPI/IRQ and oscillator |
+| Motor driver |L298N, verify wiring and supply |
+| Target RPM |desired max 4500, not qualified |
+| PWM | 1 kHz, max 65% |
+| Supply | nominal 12 V; software range 6–13 V |
+| Electrical model | prior bench Ra 15 Ω and La 6.5 mH provisional; other constants not identified |
+| Baseline PI | Kp 3e-5, Ki 1.7e-4 |
 
 ## Existing home connections (reference, not new wiring instructions)
 
