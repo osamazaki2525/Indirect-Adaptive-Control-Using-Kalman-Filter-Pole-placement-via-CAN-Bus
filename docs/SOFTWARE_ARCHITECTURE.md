@@ -74,4 +74,4 @@ The four measurement IDs 0x180/181/182/184 share a sequence counter. Validity bi
 
 ## GUI
 
-`docs/gui/` contains six actual UI scene renders generated offline from the v1.9.1 recording. They are explicitly labelled replay, not photographs of the physical touchscreen. Current final UI was checked through state/scene tests and the render pipeline; Pi 4 live UI acceptance and Pi 1B+ physical touchscreen calibration remain to be done.
+`docs/gui/` contains six actual UI scene renders generated offline from the v1.9.1 recording.
