@@ -3,7 +3,7 @@
 The two hardware profiles are not interchangeable. `config/home.py` contains frozen home commissioning settings actually used by the runtime. `config/university.json` is a separate, incomplete commissioning record, not a runnable profile. Public launchers reject `--hardware-profile university` before any CAN or GPIO access. Do not work around the gate by using the home profile on university equipment.
 
 | Parameter |  University (pending) |
-|---|---|---|
+|---|---|
 | Node 1 | Pi 1B+, 3.5-inch resistive touchscreen |
 | Node 2 | Pi 1B+, Mabuchi WRS-365SH |
 | Encoder| LM393 optical, 20 pulses/rev provisional |
