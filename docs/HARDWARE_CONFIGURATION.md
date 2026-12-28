@@ -15,7 +15,7 @@ The two hardware profiles are not interchangeable. `config/home.py` contains fro
 | Electrical model | prior bench Ra 15 Ω and La 6.5 mH provisional; other constants not identified |
 | Baseline PI | Kp 3e-5, Ki 1.7e-4 |
 
-## Existing home connections (reference, not new wiring instructions)
+## Existing connections (reference, not new wiring instructions)
 
 - BCM GPIO12 ENA (pin 32), GPIO23 IN1 (pin 16), GPIO24 IN2 (pin 18), encoder A GPIO22 (pin 15); encoder speed is internal motor speed, not gearbox output speed. Motor direction is fixed in the current application.
 - INA219 0x40 on I2C1, nominal 0.1 Ω shunt, located in motor-driver supply path; ADS1115 0x48 differential A0–A1, nominal scale 6. Both I2C devices use 3.3 V-compatible signals and a common ground. Motor terminal measurement uses the previously established protected matched attenuation circuit. Do not connect motor outputs directly to ADS1115. Neither the 1N4007 alone nor stationary software range checks establish adequate PWM transient protection.
