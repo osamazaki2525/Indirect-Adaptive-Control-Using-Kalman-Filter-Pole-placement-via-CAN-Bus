@@ -47,7 +47,7 @@ The approved final 15-requirement workbook was not available in the accessible f
 
 ## Final acceptance sequence on home hardware
 
-1. Run the entire regression suite on Pi 4. Confirm all tests pass, plan-only prints profile and does not open CAN. Confirm dependency versions and motor wiring.
+1. Run the entire regression suite. Confirm all tests pass, plan-only prints profile and does not open CAN. Confirm dependency versions and motor wiring.
 2. Start Node 2 from the final package, then Node 1 GUI. Verify stationary live measurements, peer version and no fault before START.
 3. Run Fixed PI at 1500/2000 RPM, then STOP. Select Manual mode after confirmed STOP, start at 1500 RPM, apply a validated preset while stable, check applied telemetry, STOP. Select Adaptive after confirmed STOP, run the established profile or verify candidate/applied gains in GUI; STOP and verify stationary. No load or calibration tests needed for this smoke check.
 4. Close GUI after STOP. Run the automated Fixed/Adaptive comparison using final v2.0. Record seven files. Keep independent cutoff accessible. Do not run both masters simultaneously. Abort on any fault or abnormal motion; verify actual stationary state and inspect logs before restarting.
